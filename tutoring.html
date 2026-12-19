@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personalized math tutoring for elementary, middle, and high school students. Online and in-person options.">
+  <title>Nicole Aduba Math Tutoring | Build Confidence in Math</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#172b4d;--blue:#315b91;--sky:#eaf1f8;--ink:#1d2939;--muted:#667085;--cream:#fbfaf7;--line:#e5e9ef;--white:#fff;--gold:#d5a84b}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}
+    h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.16;color:var(--navy);margin:0 0 16px} h1{font-size:clamp(2.55rem,6vw,4.7rem);letter-spacing:-.055em} h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.04em} h3{font-size:1.18rem}
+    p{margin:0 0 16px;color:var(--muted)} a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 42px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(251,250,247,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-family:Manrope,sans-serif;font-weight:800;color:var(--navy);font-size:1rem;letter-spacing:-.03em}.brand span{display:block;color:var(--blue);font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+    nav{display:flex;align-items:center;gap:26px;font-size:.9rem;color:#475467}nav a:hover{color:var(--blue)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:9px;background:var(--navy);color:white;font-weight:700;font-size:.92rem;border:1px solid var(--navy);transition:.2s}.btn:hover{background:var(--blue);transform:translateY(-1px)}.btn.light{background:white;color:var(--navy);border-color:#d8e0e9}
+    .hero{padding:88px 0 82px;background:radial-gradient(circle at 82% 22%,#e8eff7 0,transparent 30%),linear-gradient(120deg,#fbfaf7,#f3f6f9)}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}.eyebrow{display:inline-flex;gap:9px;align-items:center;color:var(--blue);font-weight:700;font-size:.78rem;letter-spacing:.13em;text-transform:uppercase;margin-bottom:22px}.eyebrow:before{content:"";width:25px;height:2px;background:var(--gold)}.hero p{font-size:1.12rem;max-width:570px;margin:24px 0 28px}.actions{display:flex;gap:12px;flex-wrap:wrap}.hero-note{margin-top:28px;font-size:.83rem;color:#7a8492}
+    .math-card{position:relative;background:white;border:1px solid #e3e8ef;border-radius:22px;padding:34px;box-shadow:0 22px 60px rgba(28,48,78,.09);min-height:330px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}.math-card:after{content:"";position:absolute;width:210px;height:210px;border:1px solid #dce6f1;border-radius:50%;right:-82px;top:-95px;box-shadow:0 0 0 25px #f6f9fc,0 0 0 50px #fbfcfd}.math-label{font-size:.72rem;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);font-weight:700}.equation{font-family:Manrope,sans-serif;font-size:clamp(2rem,4vw,3rem);font-weight:800;color:var(--navy);letter-spacing:-.06em;margin:22px 0}.equation small{font-size:.55em;color:var(--blue)}.card-bottom{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.82rem}.dot{width:9px;height:9px;border-radius:50%;background:#7ba78b;display:inline-block;margin-right:7px}
+    section{padding:84px 0}.section-head{max-width:650px;margin-bottom:38px}.section-head p{font-size:1.04rem}.soft{background:#f1f5f9}.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:65px;align-items:start}.about-mark{background:var(--navy);color:white;border-radius:18px;padding:32px;min-height:250px;display:flex;flex-direction:column;justify-content:space-between}.about-mark strong{font:800 3.5rem Manrope,sans-serif;letter-spacing:-.08em}.about-mark span{color:#c9d8e9;font-size:.88rem}.about-copy p{font-size:1.02rem}.callout{border-left:3px solid var(--gold);padding:12px 0 12px 18px;color:var(--navy);font-weight:600;margin-top:25px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid var(--line);border-radius:14px;padding:25px}.card .num{font-size:.75rem;color:var(--blue);font-weight:800;letter-spacing:.12em;margin-bottom:18px}.card p{font-size:.92rem;margin:0}.tag-list{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}.tag{background:#f0f4f8;border:1px solid #e2e9f0;color:#334e70;border-radius:999px;padding:7px 12px;font-size:.82rem;font-weight:600}
+    .approach{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.approach .card{padding:28px}.icon{width:42px;height:42px;border-radius:12px;background:var(--sky);display:grid;place-items:center;color:var(--blue);font-weight:800;margin-bottom:20px;font-size:1.15rem}
+    .pricing{display:grid;grid-template-columns:1fr 1fr;gap:20px}.price-card{border-radius:16px;background:white;border:1px solid var(--line);padding:30px}.price-card.featured{background:var(--navy);color:white;border-color:var(--navy)}.price-card.featured h3,.price-card.featured p{color:white}.price-card .price{font:800 2rem Manrope,sans-serif;color:var(--navy);margin:14px 0}.price-card.featured .price{color:white}.price-card ul{padding-left:19px;color:var(--muted);margin-bottom:0}.price-card.featured ul{color:#d7e2ee}.price-card li{margin:8px 0}
+    .faq{max-width:800px}.faq details{border-bottom:1px solid var(--line);padding:18px 0}.faq summary{font-weight:700;color:var(--navy);cursor:pointer}.faq details p{padding-top:12px;margin:0}
+    .contact{background:var(--navy);color:white}.contact h2{color:white}.contact p{color:#d1dbea}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:start}.form{background:white;border-radius:16px;padding:26px;color:var(--ink)}label{display:block;font-weight:700;font-size:.82rem;color:#344054;margin:0 0 7px}input,select,textarea{width:100%;border:1px solid #d7dee8;border-radius:8px;padding:12px 13px;font:inherit;margin-bottom:15px;background:white;color:var(--ink)}textarea{min-height:100px;resize:vertical}.form .btn{width:100%;cursor:pointer}.small{font-size:.78rem!important;color:#98a5b7!important;margin-top:12px}
+    footer{padding:25px 0;color:#7c8795;font-size:.82rem}.footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:800px){nav{display:none}.hero{padding:65px 0}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:35px}.cards,.approach{grid-template-columns:1fr 1fr}.math-card{min-height:260px}.pricing{grid-template-columns:1fr}}
+    @media(max-width:520px){.cards,.approach{grid-template-columns:1fr}.wrap{width:min(100% - 32px,1120px)}section{padding:65px 0}.hero{padding:54px 0}.math-card{padding:25px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home">Nicole Aduba <span>Math Tutoring</span></a>
+  <nav aria-label="Main navigation"><a href="#about">About</a><a href="#subjects">Subjects</a><a href="#approach">My Approach</a><a href="#pricing">Pricing</a></nav>
+  <a class="btn" href="#contact">Book a Session</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+  <div><div class="eyebrow">Personalized math support</div>
+    <h1>Math can make<br>more sense.</h1>
+    <p>Build understanding, strengthen problem-solving skills, and grow your confidence with personalized math tutoring designed around the way you learn.</p>
+    <div class="actions"><a class="btn" href="#contact">Get started <span aria-hidden="true">&nbsp;↗</span></a><a class="btn light" href="#subjects">Explore subjects</a></div>
+    <div class="hero-note">Elementary · Middle School · High School · Online & In-Person</div>
+  </div>
+  <div class="math-card" aria-label="Math is a skill you can build"><div class="math-label">A little progress adds up</div><div class="equation">Understand <small>→</small><br>Practice <small>→</small><br>Progress.</div><div class="card-bottom"><span><i class="dot"></i>One step at a time</span><span>01 / 03</span></div></div>
+</div></section>
+<section id="about"><div class="wrap about-grid">
+  <div class="about-mark"><strong>Hi!</strong><span>Welcome to Nicole Aduba Math Tutoring.</span></div>
+  <div class="about-copy"><div class="eyebrow">Meet your tutor</div><h2>Learning math, one concept at a time.</h2>
+    <p>Hi, I'm Nicole! I believe math becomes more approachable when students have the time, guidance, and encouragement to understand the reasoning behind each problem.</p>
+    <p>My goal is to create a supportive learning environment where students can ask questions, work through challenges, and build skills at a pace that works for them.</p>
+    <div class="callout">The goal isn't just to get the answer. It's to understand why the answer works.</div>
+  </div>
+</div></section>
+<section class="soft" id="subjects"><div class="wrap"><div class="section-head"><div class="eyebrow">Tutoring subjects</div><h2>Support for every stage of learning.</h2><p>From foundational skills to advanced high school math, sessions focus on the topics students are learning right now.</p></div>
+  <div class="cards">
+    <article class="card"><div class="num">01 / FOUNDATIONS</div><h3>Elementary Math</h3><p>Build number sense, fluency, and confidence with core math concepts.</p><div class="tag-list"><span class="tag">Number sense</span><span class="tag">Fractions</span><span class="tag">Decimals</span></div></article>
+    <article class="card"><div class="num">02 / MIDDLE SCHOOL</div><h3>Pre-Algebra</h3><p>Strengthen the foundations for algebra through clear explanations and guided practice.</p><div class="tag-list"><span class="tag">Integers</span><span class="tag">Expressions</span><span class="tag">Equations</span></div></article>
+    <article class="card"><div class="num">03 / HIGH SCHOOL</div><h3>Algebra 1</h3><p>Understand equations, functions, graphing, and how to solve problems step by step.</p><div class="tag-list"><span class="tag">Linear equations</span><span class="tag">Functions</span></div></article>
+    <article class="card"><div class="num">04 / HIGH SCHOOL</div><h3>Algebra 2</h3><p>Practice more advanced algebraic concepts and build connections between topics.</p><div class="tag-list"><span class="tag">Polynomials</span><span class="tag">Quadratics</span></div></article>
+    <article class="card"><div class="num">05 / HIGH SCHOOL</div><h3>Precalculus</h3><p>Develop a stronger understanding of functions, trigonometry, and mathematical relationships.</p><div class="tag-list"><span class="tag">Trigonometry</span><span class="tag">Functions</span></div></article>
+    <article class="card"><div class="num">06 / ADVANCED</div><h3>Calculus</h3><p>Work through introductory calculus concepts with an emphasis on reasoning and practice.</p><div class="tag-list"><span class="tag">Limits</span><span class="tag">Derivatives</span><span class="tag">Integrals</span></div></article>
+  </div>
+</div></section>
+<section id="approach"><div class="wrap"><div class="section-head"><div class="eyebrow">How sessions work</div><h2>Personalized, patient, and practical.</h2><p>Every student learns differently. Tutoring sessions can be shaped around current classwork, upcoming assessments, or topics that need extra attention.</p></div>
+  <div class="approach">
+    <article class="card"><div class="icon">01</div><h3>Identify the goal</h3><p>We start with what you're learning in class and which concepts you'd like to strengthen.</p></article>
+    <article class="card"><div class="icon">02</div><h3>Learn together</h3><p>Break problems into manageable steps, ask questions, and understand the reasoning.</p></article>
+    <article class="card"><div class="icon">03</div><h3>Build confidence</h3><p>Practice similar problems and review strategies you can use independently.</p></article>
+  </div>
+</div></section>
+<section class="soft" id="pricing"><div class="wrap"><div class="section-head"><div class="eyebrow">Sessions & rates</div><h2>Find a format that works.</h2><p>Choose the session format that best fits your schedule. Rates and availability can be discussed when you reach out.</p></div>
+  <div class="pricing">
+    <article class="price-card"><h3>Online tutoring</h3><div class="price">Ask for rates</div><p>Learn from home with a convenient virtual session.</p><ul><li>Flexible online scheduling</li><li>Personalized topic review</li><li>Guided problem-solving practice</li></ul></article>
+    <article class="price-card featured"><h3>In-person tutoring</h3><div class="price">Ask for rates</div><p>Meet in person for focused, one-on-one support.</p><ul><li>In-person session by arrangement</li><li>Personalized topic review</li><li>Guided problem-solving practice</li></ul></article>
+  </div>
+</div></section>
+<section><div class="wrap faq"><div class="section-head"><div class="eyebrow">Good to know</div><h2>Frequently asked questions.</h2></div>
+  <details><summary>Who can receive tutoring?</summary><p>Tutoring is intended for elementary, middle school, and high school students. Available subjects are listed above.</p></details>
+  <details><summary>Are sessions online or in person?</summary><p>Both options are available. In-person arrangements, including the meeting location, should be coordinated with a parent or guardian.</p></details>
+  <details><summary>What should students bring?</summary><p>Bring current class notes, homework or practice problems, and a list of questions or topics you'd like to review.</p></details>
+  <details><summary>Can sessions focus on homework or test preparation?</summary><p>Yes. Sessions can focus on understanding current coursework, reviewing concepts, practicing problems, or preparing for an upcoming assessment.</p></details>
+</div></section>
+<section class="contact" id="contact"><div class="wrap contact-grid">
+  <div><div class="eyebrow" style="color:#c8d8eb">Let's get started</div><h2>Ready to feel more confident in math?</h2><p>Share a little about what you're looking for, and I'll follow up to discuss tutoring options and availability.</p><p style="font-size:.9rem">For students under 18, a parent or guardian should submit or be included in the inquiry and coordinate scheduling.</p></div>
+  <form class="form" id="requestForm">
+    <label for="student">Student name</label><input id="student" name="student" required placeholder="Student's first name">
+    <label for="grade">Grade level</label><select id="grade" name="grade" required><option value="">Choose a grade level</option><option>Elementary</option><option>Middle school</option><option>High school</option></select>
+    <label for="subject">Subject</label><select id="subject" name="subject" required><option value="">Choose a subject</option><option>Elementary Math</option><option>Pre-Algebra</option><option>Algebra 1</option><option>Algebra 2</option><option>Precalculus</option><option>Calculus</option></select>
+    <label for="format">Preferred format</label><select id="format" name="format"><option>Either online or in person</option><option>Online</option><option>In person</option></select>
+    <label for="message">What would you like help with?</label><textarea id="message" name="message" placeholder="Tell me about the topics or goals. Please don't include sensitive personal information."></textarea>
+    <button class="btn" type="submit">Prepare inquiry</button>
+    <p class="small">This starter form opens an email draft. Before publishing, replace the placeholder email address in the website code with a dedicated contact email.</p>
+  </form>
+</div></section>
+</main>
+<footer><div class="wrap footer-row"><span>© <span id="year"></span> Nicole Aduba Math Tutoring</span><span>Helping students take the next step with math.</span></div></footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.getElementById('requestForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const data = new FormData(this);
+    const subject = encodeURIComponent('Math tutoring inquiry');
+    const body = encodeURIComponent(
+      'Student: ' + data.get('student') + '\\nGrade level: ' + data.get('grade') +
+      '\\nSubject: ' + data.get('subject') + '\\nPreferred format: ' + data.get('format') +
+      '\\nWhat they would like help with: ' + (data.get('message') || 'Not specified')
+    );
+    window.location.href = 'mailto:REPLACE_WITH_YOUR_EMAIL@example.com?subject=' + subject + '&body=' + body;
+  });
+</script>
+</body>
+</html>
